@@ -72,8 +72,7 @@ e-shield/
 1. تشغيل السيرفر (Backend Setup)
 تأكد من تثبيت Node.js على جهازك، ثم نفذ الأوامر التالية:
 
-# استنساخ المستودع
-git clone [https://github.com/your-username/e-shield.git](https://github.com/your-username/e-shield.git)
+# تحميل المستودع
 
 # الدخول لمجلد السيرفر
 cd e-shield/server
