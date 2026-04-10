@@ -41,20 +41,75 @@
 
 ---
 
-## 🚀 كيفية التشغيل (Getting Started)
+## 🔌 تصميم الدائرة الكهربائية (Circuit & Wiring)
+تم تصميم الدائرة الإلكترونية وتوزيع الطاقة بدقة لضمان استقرار النظام وعدم تداخل الإشارات بين الحساسات وموديولات الاتصال.
+- 🖼️ **مخطط التوصيل:** يمكنك الاطلاع على صورة التوصيلات التفصيلية داخل مجلد `hardware/`.
+- 🔗 **التصميم التفاعلي:** [اضغط هنا لمشاهدة تصميم الدائرة والمحاكاة التفاعلية](ضع_رابط_المحاكاة_هنا)
 
-### 1. تشغيل السيرفر (Backend Setup)
-تأكد من تثبيت [Node.js](https://nodejs.org/) على جهازك، ثم قم بتنفيذ الأوامر التالية في الـ Terminal:
+---
 
-```bash
+## 📂 هيكل المشروع (Project Structure)
+المستودع مقسم إلى ثلاثة أجزاء رئيسية (Monorepo) لضمان التنظيم والاحترافية:
+```text
+e-shield/
+│
+├── firmware/                 # كود الميكروكنترولر
+│   └── e-shield_esp32.ino    # كود الـ ESP32 (Arduino C++)
+│
+├── server/                   # ملفات السيرفر ولوحة التحكم
+│   ├── public/               # ملفات واجهة المستخدم (Frontend)
+│   ├── server.js             # الكود الرئيسي للسيرفر (Node.js)
+│   └── package.json          # الاعتماديات
+│
+├── hardware/                 # مخططات الدوائر والهاردوير
+│   └── wiring_diagram.png    # صورة مخطط التوصيل (Wiring Diagram)
+│
+└── README.md                 # ملف الوصف (هذا الملف)
+
+
+🚀 كيفية التشغيل (Getting Started)
+1. تشغيل السيرفر (Backend Setup)
+تأكد من تثبيت Node.js على جهازك، ثم نفذ الأوامر التالية:
+
 # استنساخ المستودع
-git clone [https://github.com/ansary184/e_shield.git](https://github.com/ansary184/e_shield.git)
+git clone [https://github.com/your-username/e-shield.git](https://github.com/your-username/e-shield.git)
 
-# الدخول لمجلد المشروع
-cd e-shield
+# الدخول لمجلد السيرفر
+cd e-shield/server
 
-# تثبيت الحزم والمكتبات المطلوبة
+# تثبيت الحزم المطلوبة (سيتم تجاهل رفع node_modules بفضل .gitignore)
 npm install
 
 # تشغيل السيرفر
 node server.js
+
+السيرفر سيعمل افتراضياً على البورت http://localhost:3000.
+
+2. تهيئة السوار (ESP32 Setup)
+اذهب إلى مجلد firmware/ وافتح ملف e-shield_esp32.ino باستخدام Arduino IDE.
+
+قم بتعديل إعدادات الشبكة والسيرفر في بداية الكود:
+
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
+const char* serverUrl = "http://YOUR_LOCAL_IP:3000/update-sensor"; 
+const char* emergencyPhone = "+201xxxxxxxxx"; // رقم الطوارئ
+
+
+تأكد من تثبيت مكتبة SparkFun MAX3010x و TinyGPS++ و ArduinoJson من مدير المكتبات.
+
+قم برفع الكود (Upload) إلى بوردة الـ ESP32.
+
+🤝 فريق العمل (Team & Credits)
+تم تصميم وتطوير هذا النظام الشامل (Hardware & Software) بواسطة:
+
+م. أنصاري محمود (Eng. Ansary Mahmoud) - Full-Stack Development & Systems Integration
+
+
+أعضاء الفريق: [
+    معاذ محمد نصر
+    كريم هاني كرم
+    فتحي عبدالرحمن
+]
+
+صُنع بشغف لإنقاذ الأرواح 💙
