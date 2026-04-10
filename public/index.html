@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Shield | Material You Dashboard</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Segoe UI', 'Tahoma', 'Geneva', 'Verdana', 'sans-serif'] },
+                    borderRadius: { '4xl': '28px' } // Material You Signature Radius
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Material Symbols (Rounded) -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet" />
+    
+<!-- Libraries (Socket, Chart.js, Leaflet) -->
+    <!-- Libraries (Socket, Chart.js, Leaflet) -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <style>
+        /* أنيميشن ناعم للتحولات */
+        * { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
+        
+        /* عكس ألوان الخريطة في الوضع الليلي لتبدو كـ Dark Map */
+        .dark .leaflet-layer, .dark .leaflet-control-zoom-in, .dark .leaflet-control-zoom-out, .dark .leaflet-control-attribution {
+            filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+        }
+        
+        #map { z-index: 10; border-radius: 28px; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        .dark .custom-scrollbar::-webkit-scrollbar-thumb { background: #475569; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-[#121316] dark:text-slate-100 min-h-screen p-4 md:p-6 lg:p-8">
+
+    <div class="max-w-7xl mx-auto">
+        
+        <!-- Header Section -->
+        <header class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+            <div class="flex items-center gap-3 w-full md:w-auto">
+                <div class="w-14 h-14 rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 flex justify-center items-center">
+                    <span class="material-symbols-rounded text-3xl">health_and_safety</span>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold">الدرع الإلكتروني</h1>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 flex items-center gap-1">
+                        <span class="material-symbols-rounded text-[16px] text-emerald-500">wifi_tethering</span>
+                        متصل بالسوار
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Theme Toggle Button -->
+            <button id="themeToggle" class="w-full md:w-auto flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-slate-200 hover:bg-slate-300 dark:bg-[#1e1f24] dark:hover:bg-[#2a2c33] font-medium active:scale-95 transition-transform">
+                <span class="material-symbols-rounded" id="themeIcon">dark_mode</span>
+                <span id="themeText">الوضع الليلي</span>
+            </button>
+        </header>
+
+        <!-- Stats Cards (Material You Tonal Design) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            
+            <!-- Heart Rate Card -->
+            <div class="bg-red-50 dark:bg-[#2a171a] p-6 rounded-4xl flex flex-col justify-between h-40">
+                <div class="flex justify-between items-start">
+                    <span class="text-red-700 dark:text-red-300 font-medium">نبض القلب</span>
+                    <span class="material-symbols-rounded text-red-500 text-3xl">favorite</span>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <h2 id="bpm" class="text-5xl font-bold text-red-900 dark:text-red-100">--</h2>
+                    <span class="text-red-600 dark:text-red-400 font-medium">BPM</span>
+                </div>
+            </div>
+
+            <!-- EMG Card -->
+            <div class="bg-blue-50 dark:bg-[#141d2e] p-6 rounded-4xl flex flex-col justify-between h-40">
+                <div class="flex justify-between items-start">
+                    <span class="text-blue-700 dark:text-blue-300 font-medium">نشاط العضلات (EMG)</span>
+                    <span class="material-symbols-rounded text-blue-500 text-3xl">waves</span>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <h2 id="emg" class="text-5xl font-bold text-blue-900 dark:text-blue-100">--</h2>
+                    <span class="text-blue-600 dark:text-blue-400 font-medium">Unit</span>
+                </div>
+            </div>
+
+            <!-- Status Card -->
+            <div id="status-card" class="bg-emerald-50 dark:bg-[#142920] p-6 rounded-4xl flex flex-col justify-between h-40 transition-colors duration-500">
+                <div class="flex justify-between items-start">
+                    <span class="text-emerald-700 dark:text-emerald-300 font-medium">الحالة العامة</span>
+                    <span id="status-icon" class="material-symbols-rounded text-emerald-500 text-3xl">check_circle</span>
+                </div>
+                <div>
+                    <h2 id="status-text" class="text-3xl font-bold text-emerald-900 dark:text-emerald-100">طبيعي</h2>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- Charts Section -->
+            <div class="lg:col-span-2 bg-white dark:bg-[#1e1f24] p-6 rounded-4xl shadow-sm border border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="material-symbols-rounded text-slate-400">monitoring</span>
+                    <h3 class="font-bold text-lg">الرسوم البيانية الحية</h3>
+                </div>
+                <div class="relative h-64 w-full">
+                    <canvas id="liveChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Logs Section -->
+            <div class="bg-white dark:bg-[#1e1f24] p-6 rounded-4xl shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col">
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="material-symbols-rounded text-slate-400">history</span>
+                    <h3 class="font-bold text-lg">سجل الأحداث</h3>
+                </div>
+                <div id="logs" class="flex-1 overflow-y-auto max-h-64 space-y-3 custom-scrollbar pr-2">
+                    <div class="text-center text-slate-400 text-sm mt-10">لا توجد أحداث مسجلة حتى الآن</div>
+                </div>
+            </div>
+
+            <!-- GPS Map Section -->
+            <div class="lg:col-span-3 bg-white dark:bg-[#1e1f24] p-6 rounded-4xl shadow-sm border border-slate-100 dark:border-slate-800">
+                <div class="flex justify-between items-center mb-6">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-rounded text-slate-400">location_on</span>
+                        <h3 class="font-bold text-lg">موقع المريض (GPS)</h3>
+                    </div>
+                    <span id="gps-status" class="text-xs bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full text-slate-500">جاري البحث عن إشارة...</span>
+                </div>
+                <div id="map" class="h-80 w-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Application Logic -->
+    <script>
+        // --- Theme Toggle Logic ---
+        const html = document.documentElement;
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const themeText = document.getElementById('themeText');
+
+        // التحقق من الوضع المحفوظ أو الافتراضي للجهاز
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+            updateThemeUI('dark');
+        } else {
+            html.classList.remove('dark');
+            updateThemeUI('light');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            const isDark = html.classList.contains('dark');
+            localStorage.theme = isDark ? 'dark' : 'light';
+            updateThemeUI(isDark ? 'dark' : 'light');
+            updateChartTheme(isDark);
+        });
+
+        function updateThemeUI(theme) {
+            if(theme === 'dark') {
+                themeIcon.innerText = 'light_mode';
+                themeText.innerText = 'الوضع النهاري';
+            } else {
+                themeIcon.innerText = 'dark_mode';
+                themeText.innerText = 'الوضع الليلي';
+            }
+        }
+
+        // --- Chart.js Setup ---
+        const ctx = document.getElementById('liveChart').getContext('2d');
+        Chart.defaults.font.family = "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif";
+        
+        const chartConfig = {
+            type: 'line',
+            data: {
+                labels: Array(20).fill(''),
+                datasets: [
+                    { label: 'النبض (BPM)', borderColor: '#ef4444', backgroundColor: '#ef444433', data: Array(20).fill(0), tension: 0.4, borderWidth: 3, pointRadius: 0 },
+                    { label: 'العضلات (EMG)', borderColor: '#3b82f6', backgroundColor: '#3b82f633', data: Array(20).fill(0), tension: 0.4, borderWidth: 3, pointRadius: 0 }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { position: 'top', labels: { usePointStyle: true, boxWidth: 8 } } },
+                scales: {
+                    x: { display: false },
+                    y: { border: { display: false }, grid: { color: 'rgba(156, 163, 175, 0.1)' } }
+                }
+            }
+        };
+        const liveChart = new Chart(ctx, chartConfig);
+
+        function updateChartTheme(isDark) {
+            const textColor = isDark ? '#f1f5f9' : '#0f172a';
+            const gridColor = isDark ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.05)';
+            liveChart.options.plugins.legend.labels.color = textColor;
+            liveChart.options.scales.y.ticks.color = textColor;
+            liveChart.options.scales.y.grid.color = gridColor;
+            liveChart.update();
+        }
+        updateChartTheme(html.classList.contains('dark')); // التطبيق المبدئي
+
+        // --- Leaflet Map Setup ---
+        const map = L.map('map', { zoomControl: false }).setView([30.0444, 31.2357], 15);
+        L.control.zoom({ position: 'bottomleft' }).addTo(map);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(map);
+        
+        // Custom Google Maps-like Marker
+        const customIcon = L.divIcon({
+            html: `<span class="material-symbols-rounded text-blue-600 dark:text-blue-400 drop-shadow-md" style="font-size: 36px; margin-top:-18px; margin-left:-9px;">location_on</span>`,
+            className: '', iconSize: [24, 24], iconAnchor: [12, 24]
+        });
+        let marker = L.marker([30.0444, 31.2357], { icon: customIcon }).addTo(map);
+
+        // --- Socket.io Data Handling ---
+        const socket = io();
+        let logsCount = 0;
+
+        socket.on('realtime-data', (data) => {
+            // تحديث البطاقات
+            document.getElementById('bpm').innerText = data.heartRate;
+            document.getElementById('emg').innerText = data.emg;
+            
+            // تحديث الرسم البياني
+            liveChart.data.datasets[0].data.shift();
+            liveChart.data.datasets[0].data.push(data.heartRate);
+            liveChart.data.datasets[1].data.shift();
+            liveChart.data.datasets[1].data.push(data.emg / 50); // قسمة لتصغير مقياس الرسم للعضلات ليتناسب مع النبض
+            liveChart.update();
+
+            // تحديث الموقع
+            if(data.lat !== 0 && data.lng !== 0) {
+                const newPos = [data.lat, data.lng];
+                marker.setLatLng(newPos);
+                map.panTo(newPos, { animate: true, duration: 1 });
+                document.getElementById('gps-status').innerText = "تم التحديد ✅";
+                document.getElementById('gps-status').classList.replace('text-slate-500', 'text-emerald-500');
+            }
+
+            // منطق التنبيه (Alert Logic)
+            const statusCard = document.getElementById('status-card');
+            const statusText = document.getElementById('status-text');
+            const statusIcon = document.getElementById('status-icon');
+
+            if(data.isSeizure) {
+                // تفعيل وضع الخطر
+                statusCard.className = "bg-red-100 dark:bg-[#4a1212] p-6 rounded-4xl flex flex-col justify-between h-40 transition-colors duration-500 animate-pulse";
+                statusCard.querySelector('span:first-child').className = "text-red-700 dark:text-red-300 font-medium";
+                statusIcon.className = "material-symbols-rounded text-red-500 text-3xl";
+                statusIcon.innerText = "warning";
+                statusText.className = "text-3xl font-bold text-red-900 dark:text-red-100";
+                statusText.innerText = "طوارئ! (نوبة)";
+                
+                addLog(data.time, "تم اكتشاف نوبة تشنج عنيفة!", "error");
+            } else {
+                // العودة للوضع الطبيعي
+                statusCard.className = "bg-emerald-50 dark:bg-[#142920] p-6 rounded-4xl flex flex-col justify-between h-40 transition-colors duration-500";
+                statusCard.querySelector('span:first-child').className = "text-emerald-700 dark:text-emerald-300 font-medium";
+                statusIcon.className = "material-symbols-rounded text-emerald-500 text-3xl";
+                statusIcon.innerText = "check_circle";
+                statusText.className = "text-3xl font-bold text-emerald-900 dark:text-emerald-100";
+                statusText.innerText = "طبيعي";
+            }
+        });
+
+        // دالة إضافة السجلات (Logs)
+        function addLog(time, msg, type = "info") {
+            const logsContainer = document.getElementById('logs');
+            if(logsCount === 0) logsContainer.innerHTML = ''; // مسح رسالة "لا توجد أحداث"
+            
+            const icon = type === "error" ? "emergency" : "info";
+            const colorClass = type === "error" ? "text-red-500 bg-red-100 dark:bg-red-900/30" : "text-blue-500 bg-blue-100 dark:bg-blue-900/30";
+            
+            const logHTML = `
+                <div class="flex items-start gap-3 p-3 rounded-2xl bg-slate-50 dark:bg-[#25272d] border border-slate-100 dark:border-slate-800">
+                    <div class="p-2 rounded-full ${colorClass} flex items-center justify-center">
+                        <span class="material-symbols-rounded text-sm">${icon}</span>
+                    </div>
+                    <div>
+                        <p class="font-medium text-sm text-slate-800 dark:text-slate-200">${msg}</p>
+                        <p class="text-xs text-slate-400 mt-1">${time}</p>
+                    </div>
+                </div>
+            `;
+            logsContainer.insertAdjacentHTML('afterbegin', logHTML);
+            logsCount++;
+        }
+    </script>
+</body>
+</html>

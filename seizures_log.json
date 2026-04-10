@@ -1,0 +1,4002 @@
+[
+  {
+    "heartRate": 115,
+    "emg": 2973,
+    "accel": 10.56591,
+    "gyro": 0.271474,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٣:٥٠ م"
+  },
+  {
+    "heartRate": 97,
+    "emg": 3384,
+    "accel": 9.96556,
+    "gyro": 0.025931,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٣:٥٢ م"
+  },
+  {
+    "heartRate": 97,
+    "emg": 3150,
+    "accel": 10.12061,
+    "gyro": 0.028278,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٣:٥٤ م"
+  },
+  {
+    "heartRate": 97,
+    "emg": 3206,
+    "accel": 10.16896,
+    "gyro": 0.0118,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٣:٥٦ م"
+  },
+  {
+    "heartRate": 38,
+    "emg": 3518,
+    "accel": 9.865409,
+    "gyro": 0.068287,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٨:١٠ م"
+  },
+  {
+    "heartRate": 48,
+    "emg": 3557,
+    "accel": 9.881281,
+    "gyro": 0.411955,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٨:١٢ م"
+  },
+  {
+    "heartRate": 48,
+    "emg": 3526,
+    "accel": 9.882973,
+    "gyro": 0.050813,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٨:١٤ م"
+  },
+  {
+    "heartRate": 48,
+    "emg": 3508,
+    "accel": 9.794679,
+    "gyro": 0.088973,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٢‏/٤‏/٢٠٢٦، ٩:٤٨:١٦ م"
+  },
+  {
+    "heartRate": 82,
+    "emg": 3189,
+    "accel": 8.926374,
+    "gyro": 6.390803,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٣‏/٤‏/٢٠٢٦، ٩:٠٢:٤٠ م"
+  },
+  {
+    "heartRate": 90,
+    "emg": 3285,
+    "accel": 10.53565,
+    "gyro": 0.101516,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٣‏/٤‏/٢٠٢٦، ٩:٠٢:٤٢ م"
+  },
+  {
+    "heartRate": 79,
+    "emg": 3321,
+    "accel": 10.08193,
+    "gyro": 0.135086,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٣‏/٤‏/٢٠٢٦، ٩:٠٢:٤٤ م"
+  },
+  {
+    "heartRate": 58,
+    "emg": 3393,
+    "accel": 10.2347,
+    "gyro": 0.113863,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٣‏/٤‏/٢٠٢٦، ٩:٠٢:٤٦ م"
+  },
+  {
+    "heartRate": 58,
+    "emg": 3373,
+    "accel": 10.11477,
+    "gyro": 0.107725,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٣‏/٤‏/٢٠٢٦، ٩:٠٢:٤٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٦:٤٩:٣٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 409,
+    "accel": 9.830148,
+    "gyro": 0.035676,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٦:٤٩:٤٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٠:٤١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 409,
+    "accel": 10.16554,
+    "gyro": 0.042829,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٠:٤٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 819,
+    "accel": 10.09276,
+    "gyro": 0.040682,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٠:٥٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1228,
+    "accel": 10.5465,
+    "gyro": 0.072788,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢١:٠٥ م"
+  },
+  {
+    "heartRate": 63,
+    "emg": 4095,
+    "accel": 10.70194,
+    "gyro": 0.046194,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢١:٢٦ م"
+  },
+  {
+    "heartRate": 63,
+    "emg": 4095,
+    "accel": 10.71572,
+    "gyro": 0.027582,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢١:٣٤ م"
+  },
+  {
+    "heartRate": 63,
+    "emg": 4095,
+    "accel": 9.864494,
+    "gyro": 0.055838,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢١:٤٢ م"
+  },
+  {
+    "heartRate": 63,
+    "emg": 4095,
+    "accel": 10.36762,
+    "gyro": 0.110359,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢١:٥٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٢:٢٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 409,
+    "accel": 10.44425,
+    "gyro": 0.048997,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٢:٣٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 819,
+    "accel": 10.40654,
+    "gyro": 0.035596,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٢:٤١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1228,
+    "accel": 10.47848,
+    "gyro": 0.043446,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٢:٤٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1638,
+    "accel": 9.984324,
+    "gyro": 0.034336,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٢:٥٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2047,
+    "accel": 10.19023,
+    "gyro": 0.236988,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:٠٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:١٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 409,
+    "accel": 10.58856,
+    "gyro": 0.033614,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:٢٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 819,
+    "accel": 10.57934,
+    "gyro": 0.040815,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:٢٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1228,
+    "accel": 10.4357,
+    "gyro": 0.033984,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:٣٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1638,
+    "accel": 10.23925,
+    "gyro": 0.048072,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:٤٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2047,
+    "accel": 9.887726,
+    "gyro": 0.54668,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:٥١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2457,
+    "accel": 9.792437,
+    "gyro": 0.036362,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٣:٥٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2866,
+    "accel": 9.732216,
+    "gyro": 0.044279,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٤:٠٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3276,
+    "accel": 9.849565,
+    "gyro": 0.042243,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٤:١٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3685,
+    "accel": 10.15925,
+    "gyro": 0.138626,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٤:٢١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 9.659498,
+    "gyro": 1.068205,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٤:٢٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 9.891024,
+    "gyro": 0.105184,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٤:٣٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.48788,
+    "gyro": 0.097437,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٤:٤٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.18642,
+    "gyro": 0.034882,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٤:٥٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.12804,
+    "gyro": 0.075786,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:٠٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 9.195158,
+    "gyro": 0.564368,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:٠٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 9.438565,
+    "gyro": 0.112212,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:١٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.57722,
+    "gyro": 0.057456,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:٢٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.7934,
+    "gyro": 0.132321,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:٣٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 11.50578,
+    "gyro": 0.346135,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:٣٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.59117,
+    "gyro": 0.235663,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:٤٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.06107,
+    "gyro": 0.103613,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٥:٥٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4095,
+    "accel": 10.04068,
+    "gyro": 0.183882,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:٠٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:١٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 391,
+    "accel": 10.39895,
+    "gyro": 0.050978,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:٢٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 780,
+    "accel": 10.39816,
+    "gyro": 0.044309,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:٢٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1159,
+    "accel": 10.79568,
+    "gyro": 0.181107,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:٣٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1569,
+    "accel": 10.2393,
+    "gyro": 0.205697,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:٤٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1929,
+    "accel": 9.692294,
+    "gyro": 0.037834,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:٥١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2295,
+    "accel": 9.682266,
+    "gyro": 0.201052,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٦:٥٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2681,
+    "accel": 9.836748,
+    "gyro": 0.042943,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٧:٠٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3039,
+    "accel": 9.875594,
+    "gyro": 0.036123,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٧:١٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3437,
+    "accel": 9.854696,
+    "gyro": 0.037306,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٧:٢١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3788,
+    "accel": 9.318362,
+    "gyro": 0.112034,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٧:٢٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3734,
+    "accel": 10.06961,
+    "gyro": 0.490744,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٧:٣٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3709,
+    "accel": 9.682029,
+    "gyro": 0.349399,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٧:٤٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3688,
+    "accel": 9.791484,
+    "gyro": 0.165321,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٧:٥٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3614,
+    "accel": 12.82014,
+    "gyro": 1.982311,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:٠٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3643,
+    "accel": 12.23366,
+    "gyro": 0.863067,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:٠٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3660,
+    "accel": 10.96499,
+    "gyro": 0.144588,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:١٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3683,
+    "accel": 11.19983,
+    "gyro": 0.019779,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:٢٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3735,
+    "accel": 10.67085,
+    "gyro": 0.038022,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:٣١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3723,
+    "accel": 10.65474,
+    "gyro": 0.031294,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:٣٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3756,
+    "accel": 10.67704,
+    "gyro": 0.038993,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:٤٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3791,
+    "accel": 10.64291,
+    "gyro": 0.050631,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٨:٥٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3805,
+    "accel": 10.58105,
+    "gyro": 0.044082,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:٠١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3807,
+    "accel": 10.70823,
+    "gyro": 0.036571,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:٠٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3879,
+    "accel": 10.65661,
+    "gyro": 0.037382,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:١٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3863,
+    "accel": 10.67859,
+    "gyro": 0.037853,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:٢٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3858,
+    "accel": 10.82368,
+    "gyro": 0.055509,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:٣٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3847,
+    "accel": 10.9118,
+    "gyro": 0.053628,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:٤٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3843,
+    "accel": 9.919716,
+    "gyro": 0.223985,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:٤٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3834,
+    "accel": 10.36609,
+    "gyro": 0.079068,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٢٩:٥٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3856,
+    "accel": 10.33494,
+    "gyro": 0.146657,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:٠٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3858,
+    "accel": 10.24007,
+    "gyro": 0.035058,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:١٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3890,
+    "accel": 10.1437,
+    "gyro": 0.096098,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:١٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3920,
+    "accel": 10.12376,
+    "gyro": 0.044237,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:٢٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3908,
+    "accel": 10.17488,
+    "gyro": 0.03459,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:٣٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3945,
+    "accel": 10.68208,
+    "gyro": 0.034792,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:٤١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3964,
+    "accel": 10.20016,
+    "gyro": 0.148222,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:٤٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3966,
+    "accel": 10.25043,
+    "gyro": 0.041288,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٠:٥٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3958,
+    "accel": 10.22303,
+    "gyro": 0.067711,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:٠٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3991,
+    "accel": 10.24805,
+    "gyro": 0.054434,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:١١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3972,
+    "accel": 10.57431,
+    "gyro": 0.037877,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:١٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4007,
+    "accel": 10.56381,
+    "gyro": 0.038245,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:٢٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4007,
+    "accel": 10.59011,
+    "gyro": 0.034898,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:٣٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 4003,
+    "accel": 10.60416,
+    "gyro": 0.033871,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:٤٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3990,
+    "accel": 10.56668,
+    "gyro": 0.038925,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:٥٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3951,
+    "accel": 10.54045,
+    "gyro": 0.037079,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣١:٥٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3922,
+    "accel": 10.59353,
+    "gyro": 0.037024,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:٠٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3920,
+    "accel": 10.55717,
+    "gyro": 0.036704,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:١٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3893,
+    "accel": 10.58186,
+    "gyro": 0.038312,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:٢٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3851,
+    "accel": 10.58069,
+    "gyro": 0.03731,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:٢٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3830,
+    "accel": 10.53645,
+    "gyro": 0.038875,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:٣٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3828,
+    "accel": 10.57512,
+    "gyro": 0.036874,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:٤٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3782,
+    "accel": 10.59937,
+    "gyro": 0.036976,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:٥١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3805,
+    "accel": 10.56761,
+    "gyro": 0.036544,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٢:٥٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3810,
+    "accel": 10.57143,
+    "gyro": 0.038598,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:٠٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3849,
+    "accel": 10.5603,
+    "gyro": 0.036408,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:١٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3866,
+    "accel": 10.56826,
+    "gyro": 0.036885,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:٢١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3855,
+    "accel": 10.58146,
+    "gyro": 0.038595,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:٢٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3871,
+    "accel": 10.57226,
+    "gyro": 0.036307,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:٣٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3886,
+    "accel": 10.5679,
+    "gyro": 0.036684,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:٤٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3886,
+    "accel": 10.5655,
+    "gyro": 0.037978,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:٥٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3865,
+    "accel": 10.5609,
+    "gyro": 0.036665,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٣:٥٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3876,
+    "accel": 10.56959,
+    "gyro": 0.037734,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٤:٠٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3845,
+    "accel": 10.58171,
+    "gyro": 0.036499,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٤:١٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3864,
+    "accel": 10.56673,
+    "gyro": 0.035557,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٤:٢٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3822,
+    "accel": 10.56206,
+    "gyro": 0.037571,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٤:٣٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3822,
+    "accel": 10.54101,
+    "gyro": 0.036386,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٤:٣٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3800,
+    "accel": 10.5503,
+    "gyro": 0.038785,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٤:٤٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3780,
+    "accel": 10.55721,
+    "gyro": 0.030949,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٤:٥٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3761,
+    "accel": 10.55834,
+    "gyro": 0.038361,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:٠١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3756,
+    "accel": 10.63191,
+    "gyro": 0.038089,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:٠٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3775,
+    "accel": 10.61219,
+    "gyro": 0.037123,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:١٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3809,
+    "accel": 10.6147,
+    "gyro": 0.038937,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:٢٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3811,
+    "accel": 10.61017,
+    "gyro": 0.036955,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:٣١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3787,
+    "accel": 10.60871,
+    "gyro": 0.036522,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:٣٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3777,
+    "accel": 10.60799,
+    "gyro": 0.037442,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:٤٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3799,
+    "accel": 10.62902,
+    "gyro": 0.037918,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٥:٥٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3812,
+    "accel": 10.61226,
+    "gyro": 0.038803,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٦:٠٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3828,
+    "accel": 10.64229,
+    "gyro": 0.037199,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٦:١٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٦:٢٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 374,
+    "accel": 10.60645,
+    "gyro": 0.038376,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٦:٣٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 754,
+    "accel": 10.61348,
+    "gyro": 0.037445,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٦:٤٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1163,
+    "accel": 10.61708,
+    "gyro": 0.037134,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٦:٥٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1527,
+    "accel": 10.63272,
+    "gyro": 0.038075,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٦:٥٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1911,
+    "accel": 10.63486,
+    "gyro": 0.037707,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:٠٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2306,
+    "accel": 10.63121,
+    "gyro": 0.040458,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:١٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2680,
+    "accel": 10.62063,
+    "gyro": 0.037778,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:٢١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3047,
+    "accel": 10.61289,
+    "gyro": 0.034082,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:٢٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3429,
+    "accel": 10.47699,
+    "gyro": 0.123982,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:٣٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3802,
+    "accel": 10.64787,
+    "gyro": 0.074772,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:٤٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3800,
+    "accel": 10.72372,
+    "gyro": 0.077563,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:٥١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3810,
+    "accel": 10.40347,
+    "gyro": 0.319039,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٧:٥٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3758,
+    "accel": 10.70238,
+    "gyro": 0.053534,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٨:٠٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3774,
+    "accel": 10.50861,
+    "gyro": 0.182253,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٨:١٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3770,
+    "accel": 10.68054,
+    "gyro": 0.047405,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٨:٢٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3750,
+    "accel": 10.63549,
+    "gyro": 0.036924,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٨:٢٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3756,
+    "accel": 10.12179,
+    "gyro": 0.208776,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٨:٣٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3770,
+    "accel": 10.62844,
+    "gyro": 0.08847,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٨:٤٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3787,
+    "accel": 10.61742,
+    "gyro": 0.106728,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٨:٥٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3823,
+    "accel": 10.68277,
+    "gyro": 0.040723,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:٠٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3811,
+    "accel": 10.6487,
+    "gyro": 0.042717,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:٠٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3771,
+    "accel": 10.72778,
+    "gyro": 0.046989,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:١٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3767,
+    "accel": 10.72464,
+    "gyro": 0.035239,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:٢٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3770,
+    "accel": 10.71572,
+    "gyro": 0.039589,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:٣٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3749,
+    "accel": 10.62043,
+    "gyro": 0.041767,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:٣٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3728,
+    "accel": 10.69761,
+    "gyro": 0.045854,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:٤٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3719,
+    "accel": 10.71227,
+    "gyro": 0.058048,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٣٩:٥٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3741,
+    "accel": 10.68015,
+    "gyro": 0.045016,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:٠١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3744,
+    "accel": 10.67856,
+    "gyro": 0.036444,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:٠٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3687,
+    "accel": 10.66241,
+    "gyro": 0.03896,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:١٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3690,
+    "accel": 10.79715,
+    "gyro": 0.042871,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:٢٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3698,
+    "accel": 10.66245,
+    "gyro": 0.035477,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:٣١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3720,
+    "accel": 10.69997,
+    "gyro": 0.03823,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:٣٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3706,
+    "accel": 10.69578,
+    "gyro": 0.043381,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:٤٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3715,
+    "accel": 10.67612,
+    "gyro": 0.036588,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٠:٥٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3730,
+    "accel": 10.69864,
+    "gyro": 0.036494,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:٠٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3760,
+    "accel": 10.71231,
+    "gyro": 0.037134,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:٠٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3710,
+    "accel": 10.69559,
+    "gyro": 0.038334,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:١٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3706,
+    "accel": 10.68099,
+    "gyro": 0.037794,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:٢٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3721,
+    "accel": 10.66188,
+    "gyro": 0.03654,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:٣٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3737,
+    "accel": 10.68989,
+    "gyro": 0.202941,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:٤٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3771,
+    "accel": 10.67496,
+    "gyro": 0.038536,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:٤٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3742,
+    "accel": 10.68603,
+    "gyro": 0.036669,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤١:٥٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3726,
+    "accel": 10.71949,
+    "gyro": 0.038328,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:٠٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3737,
+    "accel": 10.7595,
+    "gyro": 0.041843,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:١١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3737,
+    "accel": 10.69544,
+    "gyro": 0.038083,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:١٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3735,
+    "accel": 10.68172,
+    "gyro": 0.036962,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:٢٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3755,
+    "accel": 10.73186,
+    "gyro": 0.038771,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:٣٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3706,
+    "accel": 10.74508,
+    "gyro": 0.039272,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:٤١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3708,
+    "accel": 10.6864,
+    "gyro": 0.037624,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:٤٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3699,
+    "accel": 10.72425,
+    "gyro": 0.038492,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٢:٥٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٣:٢٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 377,
+    "accel": 10.68086,
+    "gyro": 0.041248,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٣:٣٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 781,
+    "accel": 10.68524,
+    "gyro": 0.037326,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٣:٣٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1184,
+    "accel": 10.69693,
+    "gyro": 0.037546,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٣:٤٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1561,
+    "accel": 10.64795,
+    "gyro": 0.037366,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٣:٥٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 1946,
+    "accel": 10.67502,
+    "gyro": 0.037483,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:٠٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2322,
+    "accel": 10.72682,
+    "gyro": 0.036947,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:٠٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 2666,
+    "accel": 10.67311,
+    "gyro": 0.037394,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:١٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3043,
+    "accel": 10.67344,
+    "gyro": 0.037421,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:٢٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3406,
+    "accel": 10.7168,
+    "gyro": 0.048602,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:٣١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3764,
+    "accel": 10.65418,
+    "gyro": 0.037368,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:٣٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3752,
+    "accel": 10.66425,
+    "gyro": 0.03815,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:٤٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3724,
+    "accel": 10.68713,
+    "gyro": 0.037454,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٤:٥٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3697,
+    "accel": 10.68627,
+    "gyro": 0.03715,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:٠٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3696,
+    "accel": 10.6881,
+    "gyro": 0.037336,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:٠٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3669,
+    "accel": 10.68866,
+    "gyro": 0.037598,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:١٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3669,
+    "accel": 10.67535,
+    "gyro": 0.038075,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:٢٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3701,
+    "accel": 10.67959,
+    "gyro": 0.037217,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:٣٢ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3728,
+    "accel": 10.70218,
+    "gyro": 0.03704,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:٤٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3718,
+    "accel": 10.6611,
+    "gyro": 0.037839,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:٤٧ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3717,
+    "accel": 10.69717,
+    "gyro": 0.037787,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٥:٥٥ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3756,
+    "accel": 10.67804,
+    "gyro": 0.03832,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:٠٣ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3783,
+    "accel": 10.68501,
+    "gyro": 0.037988,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:١٠ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3811,
+    "accel": 10.68252,
+    "gyro": 0.03791,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:١٨ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3811,
+    "accel": 10.67873,
+    "gyro": 0.038449,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:٢٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3829,
+    "accel": 10.66621,
+    "gyro": 0.038271,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:٣٤ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3838,
+    "accel": 10.69682,
+    "gyro": 0.037329,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:٤١ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3820,
+    "accel": 10.67341,
+    "gyro": 0.037207,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:٤٩ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3787,
+    "accel": 10.64962,
+    "gyro": 0.038153,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٦:٥٦ م"
+  },
+  {
+    "heartRate": 0,
+    "emg": 3836,
+    "accel": 10.71673,
+    "gyro": 0.038405,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٧:٠٤ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٧:٢٤ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 354,
+    "accel": 10.69452,
+    "gyro": 0.036962,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٧:٣١ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 730,
+    "accel": 10.6824,
+    "gyro": 0.037703,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٧:٣٩ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 1096,
+    "accel": 12.01904,
+    "gyro": 0.439561,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٧:٤٧ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 1464,
+    "accel": 10.2251,
+    "gyro": 1.087932,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٧:٥٤ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 1841,
+    "accel": 11.10259,
+    "gyro": 0.837101,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٨:٠٢ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 3612,
+    "accel": 10.24231,
+    "gyro": 0.369167,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٨:١٣ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3639,
+    "accel": 9.781749,
+    "gyro": 0.468937,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٨:٣٤ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 3636,
+    "accel": 9.419806,
+    "gyro": 0.681583,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٨:٤٣ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3646,
+    "accel": 9.961456,
+    "gyro": 0.034215,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٨:٥٠ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3656,
+    "accel": 9.99519,
+    "gyro": 0.035945,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٨:٥٩ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 3660,
+    "accel": 10.02279,
+    "gyro": 0.037191,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٩:٠٧ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 3663,
+    "accel": 10.04494,
+    "gyro": 0.035402,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٩:١٤ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 3678,
+    "accel": 10.03153,
+    "gyro": 0.037256,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٩:٢٢ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 3693,
+    "accel": 10.03361,
+    "gyro": 0.038624,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٩:٢٩ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3723,
+    "accel": 10.04029,
+    "gyro": 0.037018,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٩:٣٧ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 3742,
+    "accel": 10.2639,
+    "gyro": 2.26916,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٩:٤٥ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 3723,
+    "accel": 10.04034,
+    "gyro": 0.183965,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٤٩:٥٢ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 3690,
+    "accel": 10.82175,
+    "gyro": 0.318814,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٠:٠٠ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 3313,
+    "accel": 11.24018,
+    "gyro": 0.446561,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٠:١٩ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 3322,
+    "accel": 10.62603,
+    "gyro": 0.045434,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٠:٢٧ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 3338,
+    "accel": 10.76068,
+    "gyro": 0.042838,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٠:٣٥ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 3403,
+    "accel": 10.63139,
+    "gyro": 0.071401,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٠:٤٣ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 3481,
+    "accel": 10.84895,
+    "gyro": 0.033418,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٠:٥٠ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 3496,
+    "accel": 10.73557,
+    "gyro": 0.040321,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٠:٥٨ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3520,
+    "accel": 10.75777,
+    "gyro": 0.03746,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:٠٦ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3526,
+    "accel": 10.71006,
+    "gyro": 0.042104,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:١٣ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 3541,
+    "accel": 10.73298,
+    "gyro": 0.035005,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:٢١ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 3593,
+    "accel": 10.71961,
+    "gyro": 0.037271,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:٢٩ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 3590,
+    "accel": 10.73365,
+    "gyro": 0.045328,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:٣٦ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 3595,
+    "accel": 10.69184,
+    "gyro": 0.037819,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:٤٤ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3589,
+    "accel": 10.73335,
+    "gyro": 0.098916,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:٥٢ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 3585,
+    "accel": 10.63143,
+    "gyro": 0.053567,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥١:٥٩ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 3528,
+    "accel": 11.10963,
+    "gyro": 0.26505,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٢:٠٧ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 3519,
+    "accel": 10.89435,
+    "gyro": 0.043049,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٢:١٥ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 3475,
+    "accel": 10.72768,
+    "gyro": 0.036734,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٢:٢٢ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 3479,
+    "accel": 10.60813,
+    "gyro": 0.046249,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٢:٣٠ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 3478,
+    "accel": 10.64523,
+    "gyro": 0.041885,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٢:٣٨ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 3477,
+    "accel": 10.63495,
+    "gyro": 0.040298,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٢:٤٥ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 3486,
+    "accel": 10.70586,
+    "gyro": 0.038031,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٢:٥٣ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 3460,
+    "accel": 10.72426,
+    "gyro": 0.039742,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:٠١ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 3513,
+    "accel": 10.67982,
+    "gyro": 0.040553,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:٠٨ م"
+  },
+  {
+    "heartRate": 81,
+    "emg": 3478,
+    "accel": 10.70401,
+    "gyro": 0.038038,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:١٦ م"
+  },
+  {
+    "heartRate": 81,
+    "emg": 3490,
+    "accel": 10.67197,
+    "gyro": 0.041598,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:٢٤ م"
+  },
+  {
+    "heartRate": 81,
+    "emg": 3475,
+    "accel": 10.64607,
+    "gyro": 0.041825,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:٣١ م"
+  },
+  {
+    "heartRate": 82,
+    "emg": 3486,
+    "accel": 10.72692,
+    "gyro": 0.0366,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:٣٩ م"
+  },
+  {
+    "heartRate": 80,
+    "emg": 3486,
+    "accel": 10.71682,
+    "gyro": 0.039062,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:٤٧ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 3524,
+    "accel": 10.6562,
+    "gyro": 0.038902,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٣:٥٥ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 3490,
+    "accel": 10.61059,
+    "gyro": 0.060951,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٤:٠٢ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 3514,
+    "accel": 10.30063,
+    "gyro": 0.072223,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٤:١٠ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٤:٣١ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 150,
+    "accel": 9.981924,
+    "gyro": 0.812773,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٤:٣٨ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 300,
+    "accel": 10.76924,
+    "gyro": 0.204512,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٤:٤٦ م"
+  },
+  {
+    "heartRate": 79,
+    "emg": 1200,
+    "accel": 10.50354,
+    "gyro": 0.059605,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٤:٥٤ م"
+  },
+  {
+    "heartRate": 80,
+    "emg": 1350,
+    "accel": 10.7498,
+    "gyro": 0.034564,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:٠١ م"
+  },
+  {
+    "heartRate": 81,
+    "emg": 1500,
+    "accel": 10.72835,
+    "gyro": 0.042276,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:٠٩ م"
+  },
+  {
+    "heartRate": 80,
+    "emg": 1500,
+    "accel": 10.72313,
+    "gyro": 0.039185,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:١٧ م"
+  },
+  {
+    "heartRate": 79,
+    "emg": 1500,
+    "accel": 10.80659,
+    "gyro": 0.0477,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:٢٤ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 1500,
+    "accel": 10.60632,
+    "gyro": 0.042334,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:٣٢ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 1500,
+    "accel": 10.68096,
+    "gyro": 0.036722,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:٤٠ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 1500,
+    "accel": 10.67917,
+    "gyro": 0.038271,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:٤٧ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 1500,
+    "accel": 10.67341,
+    "gyro": 0.036827,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٥:٥٥ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 1500,
+    "accel": 10.68418,
+    "gyro": 0.041964,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٦:٠٢ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 1500,
+    "accel": 11.40544,
+    "gyro": 0.225729,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٦:١٠ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 1500,
+    "accel": 10.31472,
+    "gyro": 0.414736,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٦:١٨ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 1500,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٦:٢٥ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 1500,
+    "accel": 18.16822,
+    "gyro": 2.183862,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٦:٣٣ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 1500,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٧:٥٦:٥٧ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 4092,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٢٤ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4090,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٢٦ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 4090,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٢٨ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4089,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٣٠ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 4090,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٣٧ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4072,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٣٩ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4089,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٤١ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4078,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٤٢ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4079,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٤٩ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4087,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٥١ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 4088,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٥٤ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 4086,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٥:٥٥ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 4075,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٠٢ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 4095,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٠٤ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 4091,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٠٦ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4087,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٠٨ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4070,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:١٥ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4070,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:١٧ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4037,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:١٩ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4056,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٢٠ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 3893,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٢٧ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 3818,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٢٩ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 3903,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٣١ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 3915,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٣٣ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 3915,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٤٠ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4053,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٤٢ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4044,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٤٤ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4055,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٤٦ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4076,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٥٣ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4016,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٥٥ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4004,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٦:٥٨ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4022,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٠٠ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4030,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٠٢ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 3822,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٠٤ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 3818,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٠٦ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 3777,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٠٨ م"
+  },
+  {
+    "heartRate": 79,
+    "emg": 3791,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:١١ م"
+  },
+  {
+    "heartRate": 80,
+    "emg": 3791,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:١٧ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 3829,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٢٤ م"
+  },
+  {
+    "heartRate": 80,
+    "emg": 3858,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٢٦ م"
+  },
+  {
+    "heartRate": 80,
+    "emg": 3909,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٢٨ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 3964,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٣٠ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4017,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٣٢ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4060,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٣٥ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4076,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٣٧ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4060,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٣٩ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4047,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٤١ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4055,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٤٣ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4055,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٤٥ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4053,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٤٨ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 4060,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٥٠ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4067,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٥٢ م"
+  },
+  {
+    "heartRate": 79,
+    "emg": 4062,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٥٤ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4060,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٥٦ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4047,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٧:٥٩ م"
+  },
+  {
+    "heartRate": 79,
+    "emg": 4037,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٠١ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4043,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٠٣ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4036,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٠٥ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4018,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٠٧ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4021,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٠٩ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4040,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:١٢ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4022,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:١٤ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4043,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:١٦ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 4048,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:١٨ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4009,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٢٠ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 4009,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٢٣ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4006,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٢٥ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 3978,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٢٧ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 3973,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٢٩ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4023,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٣١ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4023,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٣٣ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4019,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٣٦ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4047,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٣٨ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4065,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٤٠ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4050,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٤٢ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4047,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٤٤ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4069,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٤٦ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4050,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٤٩ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4040,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٥١ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4058,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٥٣ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4062,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٥٥ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4049,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٥٧ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 4067,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٨:٥٩ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4079,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٠٢ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 4078,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٠٤ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 4075,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٠٦ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 4090,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٠٨ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 4082,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:١٠ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4055,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:١٢ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 4054,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:١٥ م"
+  },
+  {
+    "heartRate": 68,
+    "emg": 4056,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:١٧ م"
+  },
+  {
+    "heartRate": 69,
+    "emg": 4056,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:١٩ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4055,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٢١ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4071,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٢٣ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4072,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٢٦ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4073,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٢٨ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4073,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٣٠ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4076,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٣٢ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4088,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٣٥ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4088,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٣٧ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4086,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٣٩ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4075,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٤١ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4078,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٤٣ م"
+  },
+  {
+    "heartRate": 78,
+    "emg": 4065,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٤٦ م"
+  },
+  {
+    "heartRate": 77,
+    "emg": 4065,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٤٨ م"
+  },
+  {
+    "heartRate": 76,
+    "emg": 4058,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٥٠ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 4068,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٥٢ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4071,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٥٥ م"
+  },
+  {
+    "heartRate": 71,
+    "emg": 4073,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٥٧ م"
+  },
+  {
+    "heartRate": 70,
+    "emg": 4073,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:٠٩:٥٩ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4082,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:٠١ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 4081,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:٠٣ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4057,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:٠٥ م"
+  },
+  {
+    "heartRate": 75,
+    "emg": 4062,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:٠٧ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 4057,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:١٠ م"
+  },
+  {
+    "heartRate": 73,
+    "emg": 4039,
+    "accel": 135.6128,
+    "gyro": 17.44426,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:١٢ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 0,
+    "accel": 0,
+    "gyro": 0,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:٣٠ م"
+  },
+  {
+    "heartRate": 72,
+    "emg": 150,
+    "accel": 9.851719,
+    "gyro": 0.108844,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١٠:٣٨ م"
+  },
+  {
+    "heartRate": 74,
+    "emg": 1500,
+    "accel": 10.87317,
+    "gyro": 0.864604,
+    "isSeizure": true,
+    "lat": 0,
+    "lng": 0,
+    "time": "٩‏/٤‏/٢٠٢٦، ٨:١١:٤٥ م"
+  }
+]
